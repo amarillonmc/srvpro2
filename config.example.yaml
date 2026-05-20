@@ -35,6 +35,8 @@ deckMaxCopies: 3
 ocgcoreDebugLog: 0
 ocgcoreWasmPath: ""
 welcome: ""
+enableVip: 0
+vipGenerateCount: 500
 enableTips: 1
 tipsGet: ""
 tipsGetZh: ""
